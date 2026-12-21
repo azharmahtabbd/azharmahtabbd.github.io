@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://azharmahtabbd.github.io/sitemap.xml
