@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://azharmahtabbd.github.io/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/bn/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/about/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/services/web-development/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/services/wordpress-themes/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/services/social-media-security-recovery/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/work/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/work/islamic-kindergarten-website/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://azharmahtabbd.github.io/contact/</loc><lastmod>2026-12-30</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
